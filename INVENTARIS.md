@@ -55,6 +55,7 @@ Status: `disetujui` atau `draf`.
 | latar teras rumah Jawa (Studio 36c3167d, tracing) | `vektor/latar/bgz_latar_teras_v1.svg` | v1 | draf |
 | properti jemuran + 5 cucian | `vektor/properti/bgz_properti_jemuran_v1.svg` (`src/properti.py`) | v1 | draf |
 | klip tes "sprint jemuran": gerak lari, hujan, efek suara sintetis | `src/klip_jemuran.py` | v1 | draf |
+| format komik 4 panel + zoom per adegan (balon teks, halaman, suara) | `src/komik.py` | v1 | draf |
 
 ## Belum dibuat
 Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, intro/outro.
