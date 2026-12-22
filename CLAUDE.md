@@ -9,3 +9,18 @@
 
 ## Privasi (repo ini publik)
 Tanpa wajah atau nama anak, tanpa foto asli, tanpa alamat, kontak, data pribadi, atau kunci akses.
+
+## Aturan komik untuk reels (disetujui Aditya, 22 Des 2026)
+Acuan gaya: `src/komik2.py` dan `preview/komik_sprint_jemuran_v2.png`.
+1. Format: satu halaman komik, zoom in per adegan, zoom out untuk pindah adegan, gerak sederhana.
+2. Layout panel tidak seragam (boleh miring atau diagonal).
+3. Tiap adegan dibuat beda: latar, warna, dan sudut ambil (lebar, close-up, ekstrem). Latar tidak perlu detail, yang penting terasa pindah adegan.
+4. **Layout tidak boleh monoton: tiap reels memakai susunan yang berbeda dari reels sebelumnya.** Jumlah panel mengikuti cerita (4 sampai 9).
+5. Rotasi layout: A miring 9 panel (Sprint Jemuran); B satu panel besar + 4 kecil; C diagonal zig-zag 6 panel; D tiga strip lebar dengan panel sisipan; E grid patah 7 panel dengan satu panel tinggi; F panel ledakan di tengah dikelilingi panel kecil. Boleh tambah susunan baru.
+6. Sebelum membuat komik baru, cek catatan layout terakhir di tabel ini, lalu tambahkan barisnya.
+
+| Reels | Layout |
+|---|---|
+| Sprint Jemuran | A |
+
+Karakter, pose, dan properti tetap mengikuti aturan cek aset di atas.
