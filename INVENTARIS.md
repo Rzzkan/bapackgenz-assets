@@ -56,6 +56,8 @@ Status: `disetujui` atau `draf`.
 | properti jemuran + 5 cucian | `vektor/properti/bgz_properti_jemuran_v1.svg` (`src/properti.py`) | v1 | draf |
 | klip tes "sprint jemuran": gerak lari, hujan, efek suara sintetis | `src/klip_jemuran.py` | v1 | draf |
 | format komik 4 panel + zoom per adegan (balon teks, halaman, suara) | `src/komik.py` | v1 | draf |
+| format komik 9 panel layout miring, latar beda tiap adegan + zoom (mengikuti referensi Aditya) | `src/komik2.py`, `preview/komik_sprint_jemuran_v2.png` | v2 | draf |
+| font balon komik Comic Neue Bold (lisensi OFL) | `font/ComicNeue-Bold.ttf` | v1 | dipakai komik v2 |
 
 ## Belum dibuat
 Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, intro/outro.
