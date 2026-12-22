@@ -6,7 +6,7 @@ Aset animasi reusable karakter @bapackgenz (vektor 2D berlapis). Hak pakai milik
 - `vektor/` : SVG (kepala, ekspresi, mulut)
 - `preview/` : lembar pratinjau PNG
 - `acuan/` : potongan ilustrasi acuan (Studio ID e31c1552)
-- `src/` : `head.py` (gambar kepala), `faces.py` (ekspresi, mulut)
+- `src/` : `head.py` (gambar kepala), `faces.py` (ekspresi, mulut), `anim.py` (animasi bicara: `python3 src/anim.py suara.wav hasil.mp4`)
 
 Bangun ulang: `python3 src/build.py` (butuh opencv-python, numpy, pillow, rsvg-convert).
 

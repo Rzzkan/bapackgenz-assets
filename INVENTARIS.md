@@ -21,6 +21,7 @@ Status: `disetujui` atau `draf`.
 | mulut: kaget | `vektor/mulut/bgz_mulut_kaget_v1.svg` | v1 | draf |
 | mulut: senyum | `vektor/mulut/bgz_mulut_senyum_v1.svg` | v1 | draf |
 | mulut: tutup | `vektor/mulut/bgz_mulut_tutup_v1.svg` | v1 | draf |
+| gerak: bicara (kepala, rambut, alis, jenggot, kedip) | `src/anim.py` | v1 | draf |
 
 ## Belum dibuat
-Badan penuh, tangan, pose, busana, properti, latar, gerak, intro/outro, efek suara.
+Badan penuh, tangan, pose, busana, properti, latar, gerak badan, intro/outro, efek suara.
