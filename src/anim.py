@@ -1,6 +1,6 @@
 """Animasi bicara: python3 src/anim.py suara.wav hasil.mp4
 Mulut mengikuti volume dan warna suara; kepala, rambut, alis, jenggot, dan kedip ikut bergerak."""
-import os, sys, subprocess, tempfile, wave
+import os, re, sys, subprocess, tempfile, wave
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -45,11 +45,18 @@ def motion(o):
     return t,rot,bob,hair_r,hair_y,brow
 SHIRT='M160 1200 C220 1150 290 1120 345 1095 C500 1060 850 1040 1010 1050 C1090 1075 1170 1110 1240 1160 L1260 1320 L140 1320Z'
 def white(ds,w=80): return ''.join(P(d,'#fff','#fff',w) for d in ds)
-EARS=G('telinga',ears); HAIR=G('rambut',hairL)
+EARS=G('telinga',ears)
+NUM=re.compile(r'(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)')
+def sway(text,dx,dy):
+    """Geser ujung rambut saja: bobot 0 di garis rambut (menempel), 1 di ujung luar."""
+    def move(m):
+        x,y=float(m[1]),float(m[2]); w=min(max((np.hypot(x-590,y-560)-370)/190,0),1)**1.5
+        return f'{x+dx*w:.1f} {y+dy*w:.1f}'
+    return re.sub(r' d="([^"]*)"',lambda a:' d="'+NUM.sub(move,a[1])+'"',text)
 def frame(i,o,shape,M):
     t,rot,bob,hr,hy,brow=M
     head_t=f'translate(0 {bob[i]:.2f}) rotate({rot[i]:.2f} 600 1120)'
-    hair_t=f'translate(0 {hy[i]*.9:.2f}) rotate({np.clip(hr[i]*1.5,-1.8,1.8):.2f} 600 330)'
+    dx=float(np.clip(hr[i]*6,-9,9)); dy=float(np.clip(hy[i]*.8,-6,6))
     R='rotate(11 590 700)'
     blink=any(0<=t[i]-b<.11 for b in (1.3,3.6,5.9,8.4,11.0,13.6,16.2))
     eye=peye(368,612,0,0,closed='shut',i='L')+peye(687,542,0,0,closed='shut',i='R') if blink else EY
@@ -61,13 +68,13 @@ def frame(i,o,shape,M):
     br=f'<g transform="translate(0 {brow[i]:.2f})">{BR}</g>'
     breath=np.sin(2*np.pi*t[i]/3.8)*3
     shirt_t=f'translate(0 {breath:.2f})'
-    hair_sticker=f'<g transform="{head_t}"><g transform="{hair_t}"><g transform="{R}">{white([hair])}</g></g><g transform="{R}">{white([face,neck,earL,earR])}</g></g>'
+    hair_sticker=f'<g transform="{head_t}"><g transform="{R}">{sway(white([hair]),dx,dy)}{white([face,neck,earL,earR])}</g></g>'
     body=(hair_sticker
       +f'<g transform="{shirt_t}"><g transform="{R}"><g transform="rotate(-11 640 1220)">{white([SHIRT],60)}</g></g></g>'
       +f'<g transform="{head_t}"><g transform="{R}">{neckL}</g></g>'
       +f'<g transform="{shirt_t}"><g transform="{R}"><g transform="rotate(-11 640 1220)">{shirt}</g></g></g>'
       +f'<g transform="{head_t}"><g transform="{R}">{EARS}{faceL}<g transform="{jaw}">{beard}</g>{eye}{nose}{m}{must}{br}</g>'
-      +f'<g transform="{hair_t}"><g transform="{R}">{HAIR}</g></g></g>')
+      +f'<g transform="{R}">{sway(G("rambut",hairL),dx,dy)}</g></g>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">'
       f'<rect width="1080" height="1920" fill="#FCF7EF"/><g transform="translate(540 960) scale(.9) translate(-600 -690)">{body}</g></svg>')
 def main(wav,out):
