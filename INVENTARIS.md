@@ -59,6 +59,7 @@ Status: `disetujui` atau `draf`.
 | format komik 9 panel layout miring, latar beda tiap adegan + zoom (mengikuti referensi Aditya) | `src/komik2.py`, `preview/komik_sprint_jemuran_v2.png` | v2 | disetujui |
 | font balon komik Comic Neue Bold (lisensi OFL) | `font/ComicNeue-Bold.ttf` | v1 | disetujui |
 | suara narasi Studio pilihan Aditya: Iapetus + setelan nada (tanpa file audio) | `src/suara_studio.py` | v1 | dipilih |
+| komik v2 + voice over per panel dan gerak mulut (file suara tidak diunggah) | `src/komik2_vo.py` | v1 | draf |
 
 ## Belum dibuat
 Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, intro/outro.
