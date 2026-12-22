@@ -69,3 +69,4 @@ Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, i
 
 Catatan: badan, tangan, dan pose v1 (digambar kode, `src/body.py`) digantikan arah baru: acuan Studio lalu tracing (v2).
 Keputusan 22 Des 2026: wajah yang dipakai adalah gaya Studio (v2). Wajah v1 disimpan, tidak dipakai untuk konten baru.
+| acuan gaya feed yang tayang (potongan screenshot, krem + stiker) | `acuan/feed/` | v1 | disetujui |
