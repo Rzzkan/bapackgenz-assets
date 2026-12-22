@@ -39,8 +39,14 @@ Status: `disetujui` atau `draf`.
 | badan tracing utuh (gaya Studio) | `vektor/badan/bgz_badan_utuh_v2.svg` | v2 | draf |
 | badan tracing + kepala disetujui | `vektor/badan/bgz_badan_kepala-disetujui_v2.svg` | v2 | draf |
 | lapisan: badan, lengan kiri, lengan kanan, kepala | `vektor/badan/` (dari `src/trace.py`) | v2 | draf |
+| acuan kepala wajah Studio (3e40551b), dipilih Aditya | `acuan/kepala_acuan_3e40551b.png` | v2 | dipakai |
+| kepala dasar wajah Studio | `vektor/kepala/bgz_kepala_dasar_v2.svg` | v2 | draf |
+| 8 ekspresi wajah Studio | `vektor/ekspresi/*_v2.svg` (dari `src/wajah2.py`) | v2 | draf |
+| 8 mulut wajah Studio | `vektor/mulut/*_v2.svg` | v2 | draf |
+| gerak bicara wajah Studio | `src/anim2.py` | v2 | draf |
 
 ## Belum dibuat
 Pose duduk, jongkok, jalan, lari; busana celemek dan batik; properti (selain cangkir dan HP), latar, gerak badan, intro/outro, efek suara.
 
 Catatan: badan, tangan, dan pose v1 (digambar kode, `src/body.py`) digantikan arah baru: acuan Studio lalu tracing (v2).
+Keputusan 22 Des 2026: wajah yang dipakai adalah gaya Studio (v2). Wajah v1 disimpan, tidak dipakai untuk konten baru.
