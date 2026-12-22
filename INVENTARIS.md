@@ -73,3 +73,6 @@ Keputusan 22 Des 2026: wajah yang dipakai adalah gaya Studio (v2). Wajah v1 disi
 | komik v3: gaya feed (krem, Poppins/Kalam, stiker putih, atribut) | `src/komik3.py`, `preview/komik_sprint_jemuran_v3.png` | v3 | draf |
 | font feed: Poppins Black/ExtraBold, Kalam Bold (OFL) | `font/` | v1 | dipakai |
 | ilustrasi IG 23 Des - 1 Jan gaya feed (26 slide) | `acuan/ig_feed/` | v2 | draf |
+| komik "Niat beli galon" 5 panel, layout B (26 Des) | `src/komik_galon.py`, `preview/komik_galon_v1.png` | v1 | draf |
+| pose bawa galon kosong dan penuh (turunan pose cucian v2) | `vektor/pose/bgz_pose_galon-*_v2.svg` (`src/galon.py`) | v2 | draf |
+| properti mobil, motor, Tugu, jalan (plat disamarkan) | `src/komik_galon.py` | v1 | draf |

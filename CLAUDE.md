@@ -22,6 +22,7 @@ Acuan gaya: `src/komik2.py` dan `preview/komik_sprint_jemuran_v2.png`.
 | Reels | Layout |
 |---|---|
 | Sprint Jemuran | A |
+| Niat beli galon | B |
 
 Karakter, pose, dan properti tetap mengikuti aturan cek aset di atas.
 
