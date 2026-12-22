@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wajah2 import BASE, EKS, mulut
 # nama: (tengah kedua pupil, jarak pupil, ekspresi)
 POSE={'nunjuk':((467,290.5),84,'senyum'),'jempol':((383.5,237),69,'senyum'),'cangkir':((468,290),84,'netral'),
-      'hp':((467.5,291),83,'netral'),'garuk':((583.5,347),95,'bingung'),'lari':((519.5,228),85,'panik')}
+      'hp':((467.5,291),83,'netral'),'garuk':((583.5,347),95,'bingung'),'lari':((519.5,228),85,'panik'),'cucian':((467.5,291),84,'pasrah')}
 HEAD_CUT=[(200,0),(1110,0),(1110,720),(1000,850),(940,960),(800,1062),(656,1092),(510,1062),(370,960),(300,850),(200,720)]
 # bagian yang berada di depan kepala (tangan), tidak ikut dipotong
 DEPAN={'garuk':[(300,250),(440,243),(468,256),(470,292),(466,312),(447,305),(432,300),(428,345),(437,348),(424,366),(404,418),(340,432),(300,360)]}

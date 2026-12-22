@@ -51,9 +51,13 @@ Status: `disetujui` atau `draf`.
 | pose garuk kepala (Studio + kepala v2) | `vektor/pose/bgz_pose_garuk_v2.svg` | v2 | draf |
 | pose lari (Studio + kepala v2) | `vektor/pose/bgz_pose_lari_v2.svg` | v2 | draf |
 | acuan 6 pose dari Studio | `acuan/pose_*` | v2 | dipakai |
+| pose bawa cucian (Studio + kepala v2) | `vektor/pose/bgz_pose_cucian_v2.svg` | v2 | draf |
+| latar teras rumah Jawa (Studio 36c3167d, tracing) | `vektor/latar/bgz_latar_teras_v1.svg` | v1 | draf |
+| properti jemuran + 5 cucian | `vektor/properti/bgz_properti_jemuran_v1.svg` (`src/properti.py`) | v1 | draf |
+| klip tes "sprint jemuran": gerak lari, hujan, efek suara sintetis | `src/klip_jemuran.py` | v1 | draf |
 
 ## Belum dibuat
-Pose duduk, jongkok, jalan; gerak lari; busana celemek dan batik; properti jemuran dan baju (selain cangkir dan HP), latar, intro/outro, efek suara.
+Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, intro/outro.
 
 
 Catatan: badan, tangan, dan pose v1 (digambar kode, `src/body.py`) digantikan arah baru: acuan Studio lalu tracing (v2).
