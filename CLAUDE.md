@@ -24,3 +24,10 @@ Acuan gaya: `src/komik2.py` dan `preview/komik_sprint_jemuran_v2.png`.
 | Sprint Jemuran | A |
 
 Karakter, pose, dan properti tetap mengikuti aturan cek aset di atas.
+
+## Gaya visual feed dan komik @bapackgenz (diminta Aditya, 22 Des 2026)
+Feed, carousel, dan komik reels mengikuti feed yang sudah tayang. Acuan: `acuan/feed/`.
+- Latar krem `#FBF7EF`; judul tebal hitam (Poppins Black); kata kunci di blok oranye `#FF6A0D`, biru `#0B45C9`, atau lime `#C6EE27`.
+- Catatan tulisan tangan (Kalam), coretan lime, bintang kuning `#FFBE1A`, `@bapackgenz` di pojok, "geser ya" di slide 1 carousel.
+- Karakter bergaya stiker dengan garis putih, kaos hitam. Ukuran feed 4:5.
+- Komik reels: `src/komik3.py`.

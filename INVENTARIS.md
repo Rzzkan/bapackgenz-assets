@@ -70,3 +70,6 @@ Pose duduk, jongkok, jalan; busana celemek dan batik; properti dan latar lain, i
 Catatan: badan, tangan, dan pose v1 (digambar kode, `src/body.py`) digantikan arah baru: acuan Studio lalu tracing (v2).
 Keputusan 22 Des 2026: wajah yang dipakai adalah gaya Studio (v2). Wajah v1 disimpan, tidak dipakai untuk konten baru.
 | acuan gaya feed yang tayang (potongan screenshot, krem + stiker) | `acuan/feed/` | v1 | disetujui |
+| komik v3: gaya feed (krem, Poppins/Kalam, stiker putih, atribut) | `src/komik3.py`, `preview/komik_sprint_jemuran_v3.png` | v3 | draf |
+| font feed: Poppins Black/ExtraBold, Kalam Bold (OFL) | `font/` | v1 | dipakai |
+| ilustrasi IG 23 Des - 1 Jan gaya feed (26 slide) | `acuan/ig_feed/` | v2 | draf |
