@@ -21,7 +21,20 @@ Status: `disetujui` atau `draf`.
 | mulut: kaget | `vektor/mulut/bgz_mulut_kaget_v1.svg` | v1 | draf |
 | mulut: senyum | `vektor/mulut/bgz_mulut_senyum_v1.svg` | v1 | draf |
 | mulut: tutup | `vektor/mulut/bgz_mulut_tutup_v1.svg` | v1 | draf |
-| gerak: bicara (kepala, rambut, alis, jenggot, kedip) | `src/anim.py` | v1 | draf |
+| gerak: bicara (kepala, rambut, alis, jenggot, kedip) | `src/anim.py` | v1 | disetujui |
+| tangan: santai | `vektor/tangan/bgz_tangan_santai_v1.svg` | v1 | draf |
+| tangan: nunjuk | `vektor/tangan/bgz_tangan_nunjuk_v1.svg` | v1 | draf |
+| tangan: jempol | `vektor/tangan/bgz_tangan_jempol_v1.svg` | v1 | draf |
+| tangan: cangkir | `vektor/tangan/bgz_tangan_cangkir_v1.svg` | v1 | draf |
+| tangan: hp | `vektor/tangan/bgz_tangan_hp_v1.svg` | v1 | draf |
+| tangan: garuk | `vektor/tangan/bgz_tangan_garuk_v1.svg` | v1 | draf |
+| pose berdiri: berdiri | `vektor/pose/bgz_pose_berdiri_v1.svg` | v1 | draf |
+| pose berdiri: nunjuk | `vektor/pose/bgz_pose_nunjuk_v1.svg` | v1 | draf |
+| pose berdiri: jempol | `vektor/pose/bgz_pose_jempol_v1.svg` | v1 | draf |
+| pose berdiri: pegang cangkir | `vektor/pose/bgz_pose_pegang-cangkir_v1.svg` | v1 | draf |
+| pose berdiri: main HP | `vektor/pose/bgz_pose_main-HP_v1.svg` | v1 | draf |
+| pose berdiri: garuk kepala | `vektor/pose/bgz_pose_garuk-kepala_v1.svg` | v1 | draf |
+| busana: kaos gelap, celana pendek, sandal jepit | `src/body.py` | v1 | draf |
 
 ## Belum dibuat
-Badan penuh, tangan, pose, busana, properti, latar, gerak badan, intro/outro, efek suara.
+Pose duduk, jongkok, jalan, lari; busana celemek dan batik; properti (selain cangkir dan HP), latar, gerak badan, intro/outro, efek suara.
