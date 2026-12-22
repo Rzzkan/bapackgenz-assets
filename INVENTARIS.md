@@ -35,6 +35,12 @@ Status: `disetujui` atau `draf`.
 | pose berdiri: main HP | `vektor/pose/bgz_pose_main-HP_v1.svg` | v1 | draf |
 | pose berdiri: garuk kepala | `vektor/pose/bgz_pose_garuk-kepala_v1.svg` | v1 | draf |
 | busana: kaos gelap, celana pendek, sandal jepit | `src/body.py` | v1 | draf |
+| acuan badan penuh (Studio b1ea2fd1) | `acuan/badan_acuan_b1ea2fd1.jpg` | v1 | draf |
+| badan tracing utuh (gaya Studio) | `vektor/badan/bgz_badan_utuh_v2.svg` | v2 | draf |
+| badan tracing + kepala disetujui | `vektor/badan/bgz_badan_kepala-disetujui_v2.svg` | v2 | draf |
+| lapisan: badan, lengan kiri, lengan kanan, kepala | `vektor/badan/` (dari `src/trace.py`) | v2 | draf |
 
 ## Belum dibuat
 Pose duduk, jongkok, jalan, lari; busana celemek dan batik; properti (selain cangkir dan HP), latar, gerak badan, intro/outro, efek suara.
+
+Catatan: badan, tangan, dan pose v1 (digambar kode, `src/body.py`) digantikan arah baru: acuan Studio lalu tracing (v2).
