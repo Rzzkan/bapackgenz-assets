@@ -77,3 +77,7 @@ Keputusan 22 Des 2026: wajah yang dipakai adalah gaya Studio (v2). Wajah v1 disi
 | pose bawa galon kosong dan penuh (turunan pose cucian v2) | `vektor/pose/bgz_pose_galon-*_v2.svg` (`src/galon.py`) | v2 | draf |
 | properti mobil, motor, Tugu, jalan (plat disamarkan) | `src/komik_galon.py` | v1 | draf |
 | 9 story IG 24 Des - 1 Jan gaya feed (pakai pose v2) | `src/story.py`, `acuan/ig_story/`, `preview/ringkasan_story_24des_1jan.jpg` | v1 | draf |
+| ilustrasi feed/carousel 2-7 Jan gaya feed (14 slide, Studio dari FEED-10-5) | `acuan/ig_feed/*jan_*.jpg`, `preview/ringkasan_feed_2_8jan.jpg` | v1 | draf |
+| komik "Operasi kaos kaki sebelah" 6 panel, layout C (3 Jan); properti kaos kaki, kasur, mesin cuci, kulkas | `src/komik_minggu2.py`, `preview/komik_kaoskaki_v1.png` | v1 | draf |
+| komik "Bunyi misterius" 6 panel, layout D (8 Jan); properti jendela mobil, chat, botol | `src/komik_minggu2.py`, `preview/komik_bunyi_v1.png` | v1 | draf |
+| 7 story IG 2-8 Jan (pose v2) | `src/story.py` (argumen `2`), `acuan/ig_story/`, `preview/ringkasan_story_2_8jan.jpg` | v1 | draf |

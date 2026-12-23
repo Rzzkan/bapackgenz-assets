@@ -51,9 +51,19 @@ STORY=[
  ('31des','lari',['Tahun 2026-mu','dalam'],'SATU KATA?','b',['CUKUP SATU KATA'],'balas story ini ya'),
  ('01jan','jempol',['Hari pertama 2027,','kondisimu:'],'GIMANA?','l',['NGANTUK','SEMANGAT','BIASA AJA']),
 ]
+STORY2=[
+ ('02jan','hp',['Sore akhir pekan,','enaknya:'],'NGAPAIN?','b',['REBAHAN','JALAN']),
+ ('03jan','cangkir',['Teh sore,','kamu'],'TIM APA?','o',['ANGET','ES']),
+ ('04jan','lari',['Sarapan','buru-buru:'],'PILIH MANA?','l',['ROTI','NASI GORENG']),
+ ('05jan','garuk',['Hujan turun,','kamu'],'NGAPAIN?','b',['TIDUR','BIKIN MI']),
+ ('06jan','cucian',['Cuma boleh','satu tugas:'],'PILIH MANA?','o',['CUCI PIRING','JEMUR']),
+ ('07jan','nunjuk',['Sambal andalan','di rumahmu:'],'YANG MANA?','l',['TERASI','BAWANG']),
+ ('08jan','jempol',['Jumat malam,','rencananya:'],'APA?','b',['NONTON','TIDUR CEPAT']),
+]
 if __name__=='__main__':
     os.makedirs(sys.argv[1],exist_ok=True)
-    hasil=[buat(*x) for x in STORY]
+    dua='2' in sys.argv[2:]
+    hasil=[buat(*x) for x in (STORY2 if dua else STORY)]
     kecil=[cv2.resize(a,(324,576),interpolation=cv2.INTER_AREA) for a in hasil]
-    kecil+=[np.full((576,324,3),255,np.uint8)]
-    cv2.imwrite('preview/ringkasan_story_24des_1jan.jpg',np.vstack([np.hstack(kecil[:5]),np.hstack(kecil[5:])]))
+    while len(kecil)%5: kecil.append(np.full((576,324,3),255,np.uint8))
+    cv2.imwrite(f"preview/ringkasan_story_{'2_8jan' if dua else '24des_1jan'}.jpg",np.vstack([np.hstack(kecil[:5]),np.hstack(kecil[5:])]))
